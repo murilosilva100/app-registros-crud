@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AppRegistrosLista</string>
+    <string name="nova_imagem">Nova Imagem</string>
+    <string name="dog_image_content_description">Imagem de um cachorro aleatório</string>
+</resources>
